@@ -26,7 +26,7 @@ dotenv.config();
 
 const app = express();
 app.use(cors({
-  origin: "https://lifeshare-7le6.onrender.com",
+  origin: ["https://lifeshare-7le6.onrender.com", "https://blood-bank-frontend.onrender.com"],
   credentials: true
 }));
 app.use(express.json());
